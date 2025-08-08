@@ -1,0 +1,166 @@
+/* Reset cơ bản */ 
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f8;
+  padding: 30px;
+  color: #333;
+}
+
+/* Layout chính */
+.container {
+  max-width: 800px;
+  margin: auto;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Tiêu đề */
+h2 {
+  margin-bottom: 20px;
+  color: #2c3e50;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 8px;
+  font-size: 24px;
+}
+
+/* Form */
+form {
+  margin-bottom: 30px;
+}
+
+form div {
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+}
+
+form label {
+  width: 120px;
+  font-weight: bold;
+  color: #444;
+}
+
+form input[type="text"] {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+/* Button form */
+form button {
+  padding: 10px 18px;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+form button[type="submit"] {
+  background-color: #3498db;
+  color: white;
+  margin-right: 10px;
+}
+
+form button[type="submit"]:hover {
+  background-color: #2980b9;
+}
+
+form button[type="button"] {
+  background-color: #bdc3c7;
+  color: #333;
+}
+
+form button[type="button"]:hover {
+  background-color: #95a5a6;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin-top: 20px;
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+thead {
+  background-color: #3498db;
+  color: white;
+}
+
+th, td {
+  padding: 14px 18px;
+  text-align: left;
+  font-size: 15px;
+}
+
+tbody tr {
+  border-bottom: 1px solid #eee;
+  background-color: #f9f9f9;
+  transition: background-color 0.2s ease;
+}
+
+tbody tr:hover {
+  background-color: #ecf6fd;
+}
+
+/* Bo tròn cho hàng cuối cùng */
+tbody tr:last-child td:first-child {
+  border-bottom-left-radius: 10px;
+}
+tbody tr:last-child td:last-child {
+  border-bottom-right-radius: 10px;
+}
+
+/* Action buttons */
+td.actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* Buttons đẹp */
+button.edit-btn,
+button.delete-btn {
+  border: none;
+  border-radius: 30px;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+}
+
+button.edit-btn {
+  background-color: #f1c40f;
+  color: #333;
+}
+
+button.edit-btn:hover {
+  background-color: #d4ac0d;
+}
+
+button.delete-btn {
+  background-color: #e74c3c;
+  color: white;
+}
+
+button.delete-btn:hover {
+  background-color: #c0392b;
+}
